@@ -1,5 +1,5 @@
 --requirement requirements_base.txt
-codespell==2.3.0
+codespell==2.4.3
 isort==5.13.2
 pre-commit==3.8.0
 pre-commit-hooks==4.6.0
